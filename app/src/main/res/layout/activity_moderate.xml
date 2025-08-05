@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_above="@+id/bottomNavigationView">
+
+        <TextView
+            android:id="@+id/accessDeniedText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Access Denied"
+            android:textSize="18sp"
+            android:textColor="#D32F2F"
+            android:visibility="gone"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:textStyle="bold" />
+
+        <SearchView
+            android:id="@+id/searchViewModerate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:queryHint="Search blogs..." />
+
+        <TextView
+            android:id="@+id/blogCountModerate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moderate Blogs: 0"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewModerate"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/selector"
+        app:itemTextColor="@color/black"
+        android:background="?android:attr/windowBackground" />
+
+</RelativeLayout>

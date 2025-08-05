@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1059991530110",
+    "firebase_url": "https://blogapp-86a3e-default-rtdb.firebaseio.com",
+    "project_id": "blogapp-86a3e",
+    "storage_bucket": "blogapp-86a3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059991530110:android:f557f070d79e2f3ef1062f",
+        "android_client_info": {
+          "package_name": "com.example.blogapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1059991530110-4mkh4lllvtvk9lrlmfihkbn4sap57tts.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.blogapp",
+            "certificate_hash": "1b5d1d446a80f42ce217ac34a614eb3a3ed86d7f"
+          }
+        },
+        {
+          "client_id": "1059991530110-gbi8hf1dr82et4oc0b7qdfeuif0ik8af.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIdA85-ZRoi5stQhKO6x5PI3bRrF2BK0o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1059991530110-gbi8hf1dr82et4oc0b7qdfeuif0ik8af.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
